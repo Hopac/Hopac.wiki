@@ -1,3 +1,0 @@
-Contents:
-
-* [[Questions and Answers]]
